@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #imgBox{
+            width: 50%;
+            height: 450px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin-top: 40px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <input type="number" name="" id="userInput" placeholder="Enter a number to generate image....." onchange="handleImg()">
+<button ondblclick="handleImg()">Send</button>
+<div id="imgBox">
+</div>
+
+
+
+<p id="deva">Deva Yadav</p>
+<input type="number" id="textSize" placeholder="enter text size">
+<button onclick="handleTextSize()">change font size</button>
+    <script>
+
+        function handleImg(){
+            let inputValue = document.getElementById("userInput").value;
+            let imageBox = document.getElementById("imgBox")
+            imageBox.style.backgroundImage =`url("https://picsum.photos/300/200?random=${inputValue}")`
+            imageBox.style.display = "block"
+        }
+        
+        function handleTextSize(){
+            let deva = document.getElementById("deva")
+            let textSize = document.getElementById("textSize").value
+            
+            
+            deva.style.fontSize = textSize+"px"
+// deva.style.fontWeight = "bold"
+
+        }
+    </script>
+</body>
+</html>
